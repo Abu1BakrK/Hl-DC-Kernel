@@ -1,0 +1,15 @@
+# Kernel build artifacts
+src/
+linux-*.tar.*
+*.o
+*.cmd
+*.ko
+*.mod
+*.tmp
+vmlinux
+Module.symvers
+modules.order
+
+# makepkg stuff
+pkg/
+pkgbase/
